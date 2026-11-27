@@ -1,0 +1,7 @@
+A,B,mean_diff,sd_diff,A_better_share,p_wilcoxon
+MCD std,MCD entropy,-0.0757,0.0435,0.0,0.0
+MCD MI,MCD entropy,-0.2215,0.0926,0.0,0.0
+Ens. MI,Ens. entropy,-0.1723,0.094,0.0,0.0
+MCD entropy,Det. softmax,-0.0041,0.0353,0.45,0.8124
+Ens. entropy,MCD entropy,0.0124,0.0347,0.45,0.2455
+MCD std,Det. softmax,-0.0798,0.0526,0.05,0.0
